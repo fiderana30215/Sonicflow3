@@ -1,0 +1,21 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">SonicFlow</string>
+    
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Your Music, Your Flow</string>
+    
+    <!-- Auth Screens -->
+
+    <!-- Library Screen -->
+
+    <!-- Player Screen -->
+
+    <!-- Playlist Screen -->
+
+    <!-- Track Actions -->
+
+    <!-- Errors -->
+
+    <!-- General -->
+</resources>

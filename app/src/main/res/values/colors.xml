@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SonicFlow Brand Colors - Violet/Purple Theme -->
+
+    <!-- Splash Screen Colors -->
+    <color name="splash_background">#1A1A2E</color>
+    
+    <!-- Dark Theme Colors -->
+
+    <!-- Text Colors -->
+
+    <!-- Accent Colors -->
+
+    <!-- Legacy Android Colors (kept for compatibility) -->
+</resources>
